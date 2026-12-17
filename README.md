@@ -348,7 +348,7 @@ The original submission is preserved unmodified in [`reports/`](reports/), and t
 | "GBR + FRA demand +15% adds €1.2M"; "PRT +€9 ADR adds €540K" | €1,081,648.74; €475,713 | Arithmetic corrected |
 | "Every number is a direct SQL output / no assumptions"; "actual revenue may be 15–30% higher" | Report mixes facts, top-N extracts, unweighted row means, and assumptions; no ancillary-spend field exists | Separated and labelled; estimate not repeated |
 | Dashboard: Q6 seasonality month labels | Q6 CSV export rows labelled with wrong months (e.g., "2016 January" = true April 2016) | PBIX page defect; verified monthly table in README |
-| Dashboard: unweighted KPI cards (378.51, 105.38, 54.04%, 13.7%, 27.25%) and P6 "€8.2m" subtitle vs €15.44M card | Weighted/pooled values: €343.05, €101.93, 45.21%, 14.57%, 37.55% | Documented in the audit; report rebuild recommended |
+| Dashboard: unweighted KPI cards (378.51, 105.38, 54.04%, 13.7%, 27.25%) and the page 6 "€8.2m" subtitle vs €15.44M card | Weighted/pooled values: €343.05, €101.93, 45.21%, 14.57%, 37.55% | Documented in the audit; report rebuild recommended |
 
 ---
 
