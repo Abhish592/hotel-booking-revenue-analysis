@@ -27,6 +27,10 @@ A two-property hotel business (City Hotel and Resort Hotel, Portugal) needs to k
 >
 > The original submission PDFs are included unmodified for provenance; their narrative contains several errors that are corrected here and documented in [reports/README.md](reports/README.md) and the [metric audit](docs/metric_audit.md).
 
+## KPI, stakeholder and product lens
+
+The [KPI reference](kpi/README.md) catalogues every verified metric with its definition, scope, evidence type, primary stakeholder, and source query. The [stakeholder map](stakeholders/README.md) shows who is accountable for each decision and what they need from the analysis. The [product analysis lens](product-analysis/README.md) separates genuine product hypotheses and experiments from what this dataset cannot prove.
+
 ---
 
 ## 1. Introduction
@@ -374,6 +378,13 @@ hotel-booking-revenue-analysis/
 ├── README.md
 ├── .gitignore
 ├── .gitattributes                         # Keeps PDF, PBIX, PBIT, PNG files byte-for-byte
+├── kpi/
+│   ├── README.md                          # KPI catalogue: definitions, scope, owners, sources
+│   └── kpi_summary.csv                    # Machine-readable KPI register
+├── stakeholders/
+│   └── README.md                          # Accountability map, decision rights, stakeholder briefs
+├── product-analysis/
+│   └── README.md                          # Product hypotheses, instrumentation, experiment backlog
 ├── dashboard/
 │   └── previews/                          # 8 genuine screenshots from the v8 PBIX
 │       ├── 01-cover-executive-overview.png
@@ -410,7 +421,9 @@ hotel-booking-revenue-analysis/
 
 - New to the project? Read the [methodology and caveats](docs/methodology_and_caveats.md), then open the [PBIX](powerbi/Hotel_Booking_Enterprise_v8.pbix).
 - Reviewing the analysis? Start with the [SQL guide](sql/README.md).
-- Checking a number? See the [metric audit](docs/metric_audit.md) and [data dictionary](docs/data_dictionary.md).
+- Checking a number? See the [metric audit](docs/metric_audit.md), [data dictionary](docs/data_dictionary.md), and [KPI reference](kpi/README.md).
+- Mapping the decision? See the [stakeholder map](stakeholders/README.md).
+- Looking for product opportunities? See the [product analysis lens](product-analysis/README.md).
 - Reviewing the original submission? Read [reports/README.md](reports/README.md) first.
 
 ---

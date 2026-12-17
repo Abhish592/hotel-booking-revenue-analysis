@@ -8,6 +8,9 @@ data/*.zip
 *.xls
 *.zip
 
+# KPI register is documentation, not raw data
+!kpi/kpi_summary.csv
+
 # Secrets and local configuration
 .env
 .env.*
