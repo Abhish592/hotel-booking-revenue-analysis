@@ -1,0 +1,5 @@
+# Preserve binary deliverables byte-for-byte on checkout
+*.pdf binary
+*.pbix binary
+*.pbit binary
+*.png binary
